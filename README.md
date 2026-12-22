@@ -72,52 +72,52 @@ The global Database-as-a-Service (DBaaS) and cloud database market is estimated 
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Supabase (`supabase/supabase`)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase (`supabase/supabase`)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source Postgres development platform providing a full-featured DBaaS stack with authentication, instant APIs, edge functions, and realtime subscriptions.
 
-- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
+- **[CockroachDB (`cockroachdb/cockroach`)](https://github.com/cockroachdb/cockroach)** [![GitHub_Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Cloud-native, distributed SQL database engineered for horizontal scalability, strong consistency, and survivable multi-region deployments.
 
-- **[Dragonfly (`dragonflydb/dragonfly`)](https://github.com/dragonflydb/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
+- **[Dragonfly (`dragonflydb/dragonfly`)](https://github.com/dragonflydb/dragonfly)** [![GitHub_Stars](https://img.shields.io/github/stars/dragonflydb/dragonfly?style=social&color=white)](https://github.com/dragonflydb/dragonfly/stargazers)  
   Modern, multi-threaded in-memory data store fully compatible with Redis and Memcached APIs, delivering high throughput with lower memory overhead.
 
-- **[Neon (`neondatabase/neon`)](https://github.com/neondatabase/neon)** [![GitHub stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
+- **[Neon (`neondatabase/neon`)](https://github.com/neondatabase/neon)** [![GitHub_Stars](https://img.shields.io/github/stars/neondatabase/neon?style=social&color=white)](https://github.com/neondatabase/neon/stargazers)  
   Serverless open-source Postgres separating storage and compute to enable instant branching, autoscaling, and scale-to-zero.
 
-- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   CNCF graduated database clustering system for horizontal scaling of MySQL, powering massive-scale sharded deployments.
 
-- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
+- **[CloudNativePG (`cloudnative-pg/cloudnative-pg`)](https://github.com/cloudnative-pg/cloudnative-pg)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudnative-pg/cloudnative-pg?style=social&color=white)](https://github.com/cloudnative-pg/cloudnative-pg/stargazers)  
   CNCF sandbox open-source Kubernetes operator managing declarative, highly available PostgreSQL clusters with native streaming replication, PITR backups, and connection pooling.
 
-- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
+- **[Patroni (`patroni/patroni`)](https://github.com/patroni/patroni)** [![GitHub_Stars](https://img.shields.io/github/stars/patroni/patroni?style=social&color=white)](https://github.com/patroni/patroni/stargazers)  
   Template for high-availability PostgreSQL with Python and distributed consensus stores (etcd, Consul, ZooKeeper, Kubernetes).
 
-- **[Zalando Postgres Operator (`zalando/postgres-operator`)](https://github.com/zalando/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
+- **[Zalando Postgres Operator (`zalando/postgres-operator`)](https://github.com/zalando/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/zalando/postgres-operator?style=social&color=white)](https://github.com/zalando/postgres-operator/stargazers)  
   Production-proven open-source Kubernetes operator creating and managing self-healing PostgreSQL clusters powered by Patroni, Spilo, and pgBouncer.
 
-- **[pgBackRest (`pgbackrest/pgbackrest`)](https://github.com/pgbackrest/pgbackrest)** [![GitHub stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
+- **[pgBackRest (`pgbackrest/pgbackrest`)](https://github.com/pgbackrest/pgbackrest)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
   Reliable, high-performance PostgreSQL backup and restore solution supporting parallel compression, encryption, and S3/GCS/Azure PITR.
 
-- **[PgBouncer (`pgbouncer/pgbouncer`)](https://github.com/pgbouncer/pgbouncer)** [![GitHub stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
+- **[PgBouncer (`pgbouncer/pgbouncer`)](https://github.com/pgbouncer/pgbouncer)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbouncer/pgbouncer?style=social&color=white)](https://github.com/pgbouncer/pgbouncer/stargazers)  
   Lightweight connection pooler for PostgreSQL reducing connection overhead and improving database scalability.
 
-- **[Crunchy Postgres for Kubernetes (`CrunchyData/postgres-operator`)](https://github.com/CrunchyData/postgres-operator)** [![GitHub stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
+- **[Crunchy Postgres for Kubernetes (`CrunchyData/postgres-operator`)](https://github.com/CrunchyData/postgres-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/CrunchyData/postgres-operator?style=social&color=white)](https://github.com/CrunchyData/postgres-operator/stargazers)  
   Apache-2.0 enterprise-grade GitOps PostgreSQL operator for Kubernetes featuring automated disaster recovery, pgBackRest, TLS, and monitoring.
 
-- **[KubeBlocks (`apecloud/kubeblocks`)](https://github.com/apecloud/kubeblocks)** [![GitHub stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
+- **[KubeBlocks (`apecloud/kubeblocks`)](https://github.com/apecloud/kubeblocks)** [![GitHub_Stars](https://img.shields.io/github/stars/apecloud/kubeblocks?style=social&color=white)](https://github.com/apecloud/kubeblocks/stargazers)  
   Open-source Kubernetes database control plane automating Day-2 operations, backups, scaling, and failover across 35+ engines including PostgreSQL, MySQL, MongoDB, Redis, ClickHouse, and Kafka.
 
-- **[Bitnami / Spotahome Redis Operator (`spotahome/redis-operator`)](https://github.com/spotahome/redis-operator)** [![GitHub stars](https://img.shields.io/github/stars/spotahome/redis-operator?style=social&color=white)](https://github.com/spotahome/redis-operator/stargazers)  
+- **[Bitnami / Spotahome Redis Operator (`spotahome/redis-operator`)](https://github.com/spotahome/redis-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/spotahome/redis-operator?style=social&color=white)](https://github.com/spotahome/redis-operator/stargazers)  
   Open-source Kubernetes operator deploying and managing high-availability Redis and Sentinel topologies with automated failover.
 
-- **[Percona Everest (`percona/everest`)](https://github.com/percona/everest)** [![GitHub stars](https://img.shields.io/github/stars/percona/everest?style=social&color=white)](https://github.com/percona/everest/stargazers)  
+- **[Percona Everest (`percona/everest`)](https://github.com/percona/everest)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/everest?style=social&color=white)](https://github.com/percona/everest/stargazers)  
   Apache-2.0 open-source cloud-native DBaaS control plane and web UI for provisioning and managing PostgreSQL, MySQL, and MongoDB clusters across Kubernetes clouds.
 
-- **[Percona Operator for MySQL / PXC (`percona/percona-xtradb-cluster-operator`)](https://github.com/percona/percona-xtradb-cluster-operator)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-xtradb-cluster-operator?style=social&color=white)](https://github.com/percona/percona-xtradb-cluster-operator/stargazers)  
+- **[Percona Operator for MySQL / PXC (`percona/percona-xtradb-cluster-operator`)](https://github.com/percona/percona-xtradb-cluster-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-xtradb-cluster-operator?style=social&color=white)](https://github.com/percona/percona-xtradb-cluster-operator/stargazers)  
   Open-source Kubernetes operator automating deployment, synchronous multi-master replication, and scheduled backups for Percona XtraDB Cluster (MySQL).
 
-- **[Percona Operator for MongoDB (`percona/percona-server-mongodb-operator`)](https://github.com/percona/percona-server-mongodb-operator)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-server-mongodb-operator?style=social&color=white)](https://github.com/percona/percona-server-mongodb-operator/stargazers)  
+- **[Percona Operator for MongoDB (`percona/percona-server-mongodb-operator`)](https://github.com/percona/percona-server-mongodb-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-server-mongodb-operator?style=social&color=white)](https://github.com/percona/percona-server-mongodb-operator/stargazers)  
   Apache-2.0 open-source Kubernetes operator managing production MongoDB replica sets and sharded clusters with automated PITR backups and TLS security.
 
 
